@@ -10,6 +10,6 @@ It will download the repository to `evoplex/evoplex` relative to your current di
 
 #### Instructions
 Evoplex is cross-platform and can be built on Linux, Windows and macOS. There are different instructions for each operating system, please refer to the links below:
-* [Building on Windows]()
-* [Building on Linus]()
-* [Building on macOS]()
+* [Building on Windows](Building on Windows)
+* [Building on Linux](Building on Linux)
+* [Building on macOS](Building on macOS)
