@@ -53,7 +53,7 @@ If you installed all [dependencies](#installing-dependencies) correctly,
     * Click on `Configure Project`
 4. Wait until the project loads, go back to the 'Projects' panel. There, make sure you target `ALL_BUILD` in the build steps. Optionally, you may want to set the `/maxcpucount:N` variable to build it in parallel, where N is the number of working threads.
 <p align="center">
-  <img alt="QtCreator" src="https://evoplex.github.io/assets/img/qtcreator-windows-settings.png" width="60%">
+  <img alt="QtCreator" src="https://raw.githubusercontent.com/evoplex/evoplex.github.io/master/assets/img/qtcreator-windows-settings.png">
 </p>
 
 
