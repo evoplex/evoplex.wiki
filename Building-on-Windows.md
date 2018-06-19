@@ -1,4 +1,4 @@
-We assume that you have already obtained the source code and placed it at `C:\evoplex\evoplex\`. No? please, follow the instructions [here](Build-from-Source-Code) first.
+We assume that you have already obtained the source code and placed it at `C:\evoplex\evoplex\`. No? Please, follow the instructions [here](Build-from-Source-Code) first.
 
 #### Table of Contents
 * [Installing dependencies](#installing-dependencies)
@@ -27,11 +27,34 @@ We assume that you have already obtained the source code and placed it at `C:\ev
             3. Click Edit. If the PATH environment variable does not exist, click New.
             4. In the Edit System Variable (or New System Variable) window, copy the value specified above.
             5. Click OK. Close all remaining windows by clicking OK.
-            6. You may need to reboot the computer to apply those changes.
 
+* :collision: **After installing all those dependencies, reboot the computer.**
 
 ## Building with QtCreator
-`TODO! Help us!`
+
+#### Configuring QtCreator
+If you installed all [dependencies](#installing-dependencies) correctly,
+1. In QtCreator, open `Tools>Options...` in the toolbar
+2. Open the 'Kits' tab in the `Build&Run` panel.
+3. Click on the auto-detected kit (eg., *Desktop Qt 5.11.0 MSVC2017 64bit*)
+    1. Make sure the compiler (C and C++) is set correctly. For example:
+        * C ``*Microsoft Visual C++ Compiler 15.0 (amd64)*``
+        * C++ ``*Microsoft Visual C++ Compiler 15.0 (amd64)*``
+    2. Make sure that the path to the `CMake Tool` was detected (eg., `C:\Program Files\CMake\bin\cmake.exe`)
+    3. Make sure the CMake generator is set to your version of Visual Studio (eg., `Visual Studio 15 2017 Win64`). Leave the fields `Platform` and `Toolset` blank.
+4. Click on OK
+
+#### Configuring QtCreator for Evoplex
+1. In the toolbar, click on `File > Open File or Project...`
+2. In the `C:\evoplex\evoplex\` directory, select the `CMakeLists.txt` file
+3. Open the `Projects` panel (it may open automatically when you first open the CMake file)
+    * Select the desired modes (eg., Release)
+    * Choose the directory in which Evoplex will be built (eg., `C:/evoplex/evoplex/build/`)
+    * Click on `Configure Project`
+4. Wait until the project loads, go back to the 'Projects' panel. There, make sure you target `ALL_BUILD` in the build steps. Optionally, you may want to set the `/maxcpucount:N` variable to build it in parallel, where N is the number of working threads.
+<p align="center">
+  <img alt="QtCreator" src="https://evoplex.github.io/assets/img/qtcreator-windows-settings.png" width="60%">
+</p>
 
 
 ## Building with Visual Studio 2017
