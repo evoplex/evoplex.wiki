@@ -2,6 +2,7 @@ We assume that you have already obtained the source code and placed it at `C:\ev
 
 #### Table of Contents
 * [Installing dependencies](#installing-dependencies)
+* [Building from the command-line](#building-from-the-command-line)
 * [Building with QtCreator](#building-with-qtcreator)
 * [Building with Visual Studio 2017](#building-with-visual-studio-2017)
 
@@ -30,6 +31,28 @@ We assume that you have already obtained the source code and placed it at `C:\ev
 
 * :collision: **After installing all those dependencies, reboot the computer.**
 
+
+## Building from the command-line
+If you installed [Git](https://gitforwindows.org/) and all [dependencies](#installing-dependencies) correctly, you should have Git Bash installed on your computer.
+1. Open Git Bash
+2. access the root Evoplex directory, eg., `cd /c/evoplex/`
+3. create a build directory and access it, ie., `mkdir build && cd build`
+4. assuming the repository is at `C:/evoplex/evoplex`; run cmake to generate the build files `cmake.exe -G"Visual Studio 15 2017 Win64" ../evoplex`
+5. Finally, build it! `cmake.exe --build . --config Release --target ALL_BUILD -- /maxcpucount:8`
+
+All commands:
+```bash
+cd /c/evoplex/
+mkdir build && cd build
+cmake.exe -G"Visual Studio 15 2017 Win64" ../evoplex
+cmake.exe --build . --config Release --target ALL_BUILD -- /maxcpucount:8
+```
+
+Now, to run Evoplex:
+```bash
+./bin/evoplex
+```
+
 ## Building with QtCreator
 
 #### Configuring QtCreator
@@ -55,7 +78,3 @@ If you installed all [dependencies](#installing-dependencies) correctly,
 <p align="center">
   <img alt="QtCreator" src="https://raw.githubusercontent.com/evoplex/evoplex.github.io/master/assets/img/qtcreator-windows-settings.png">
 </p>
-
-
-## Building with Visual Studio 2017
-`TODO! Help us!`
