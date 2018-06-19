@@ -1,4 +1,4 @@
-We assume that you have already obtained the source code and placed it at `C:\evoplex\evoplex\`. No? please, follow the instructions [here](../Build-from-Source-Code) first.
+We assume that you have already obtained the source code and placed it at `C:\evoplex\evoplex\`. No? please, follow the instructions [here](Build-from-Source-Code) first.
 
 #### Table of Contents
 * [Installing dependencies](#installing-dependencies)
