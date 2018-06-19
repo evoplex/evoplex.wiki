@@ -34,18 +34,18 @@ We assume that you have already obtained the source code and placed it at `C:\ev
 
 #### Configuring QtCreator
 If you installed all [dependencies](#installing-dependencies) correctly,
-1. In QtCreator, open `Tools>Options...` in the toolbar
+1. In QtCreator, open `Tools => Options...` in the toolbar
 2. Open the 'Kits' tab in the `Build&Run` panel.
 3. Click on the auto-detected kit (eg., *Desktop Qt 5.11.0 MSVC2017 64bit*)
     1. Make sure the compiler (C and C++) is set correctly. For example:
-        * C ``*Microsoft Visual C++ Compiler 15.0 (amd64)*``
-        * C++ ``*Microsoft Visual C++ Compiler 15.0 (amd64)*``
+        * C ``Microsoft Visual C++ Compiler 15.0 (amd64)``
+        * C++ ``Microsoft Visual C++ Compiler 15.0 (amd64)``
     2. Make sure that the path to the `CMake Tool` was detected (eg., `C:\Program Files\CMake\bin\cmake.exe`)
     3. Make sure the CMake generator is set to your version of Visual Studio (eg., `Visual Studio 15 2017 Win64`). Leave the fields `Platform` and `Toolset` blank.
-4. Click on OK
+4. Click OK
 
 #### Configuring QtCreator for Evoplex
-1. In the toolbar, click on `File > Open File or Project...`
+1. In the toolbar, click on `File => Open File or Project...`
 2. In the `C:\evoplex\evoplex\` directory, select the `CMakeLists.txt` file
 3. Open the `Projects` panel (it may open automatically when you first open the CMake file)
     * Select the desired modes (eg., Release)
