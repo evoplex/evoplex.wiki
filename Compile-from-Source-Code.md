@@ -1,5 +1,14 @@
 If you want to debug an issue or want to understand how Evoplex works, you'll want to get the source, build and run it locally. Evoplex is cross-platform and can be built on Linux, Windows and macOS.
 
+#### Table of Contents  
+* [Getting the source code](#getting-the-source-code)
+* [Installing dependencies](#installing-dependencies)
+    * [Linux](#linux)
+    * [Windows](#windows)
+* [Building Evoplex on Linux](#building-evoplex-on-linux)
+* [Building Evoplex on Windows](#building-evoplex-on-windows)
+* [Building Evoplex on macOS](#building-evoplex-on-macos)
+
 ## Getting the source code
 Assuming you have [Git](https://git-scm.com/downloads) installed on your computer, you can fork the repository on GitHub and clone it from `https://github.com/<your-username>/<your-repo-name>`, or you can clone it directly from our repository as follows:
 ```
@@ -14,6 +23,7 @@ It will download the repository to `evoplex/evoplex` relative to your current di
 
 ### Windows
 * **Microsoft Visual Studio Community 2017:**
+    * [Download](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) and install the `Desktop development with C++` component.
 * **CMake:**
     * [Download](https://cmake.org/download) and install the latest version of CMake, eg., `cmake-3.11.3-win64-x64.msi`
     * When installing, select the `Add CMake to the system PATH for all users` option.
@@ -22,7 +32,7 @@ It will download the repository to `evoplex/evoplex` relative to your current di
 
 ### Linux
 Run the command below to install all of the necessary requirements:
-#### Ubuntu >= 17.10 and Debian >= 10 (Buster)
+#### Ubuntu >= 17.10 (Artful) and Debian >= 10 (Buster)
 ```
 sudo apt-get install cmake qt-default libqt5charts5-dev
 ```
@@ -34,3 +44,25 @@ sudo dnf install cmake qt5-qtbase-devel qt5-qtcharts
 ```
 sudo zypper install cmake libqt5-qtbase libQt5Charts5
 ```
+
+
+## Building Evoplex on Linux
+Assuming you are at `/home/you/evoplex` and that source code is at `/home/you/evoplex/evoplex`
+```
+mkdir build
+cd build
+cmake ../evoplex/
+make -j8
+```
+To run Evoplex:
+```
+./bin/evoplex
+```
+
+
+## Building Evoplex on Windows
+`TODO! Help us!`
+
+
+## Building Evoplex on macOS
+`TODO! Help us!`
