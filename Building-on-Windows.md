@@ -4,7 +4,6 @@ We assume that you have already obtained the source code and placed it at `C:\ev
 * [Installing dependencies](#installing-dependencies)
 * [Building from the command-line](#building-from-the-command-line)
 * [Building with QtCreator](#building-with-qtcreator)
-* [Building with Visual Studio 2017](#building-with-visual-studio-2017)
 
 
 ## Installing dependencies
