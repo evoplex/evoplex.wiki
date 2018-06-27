@@ -22,7 +22,7 @@ We assume that you have already obtained the source code and placed it at `C:\ev
         * *If you installed Qt for 32-bit:* `C:\Qt\Qt5.11.0\msvc2017;C:\Qt\Qt5.11.0\msvc2017\bin;C:\Qt\Qt5.11.0\msvc2017\lib;C:\Qt\Qt5.11.0\msvc2017\include`
 
         * How to set the `PATH` on Windows 10 and 8:
-            1. Search for `Edit Environment Variables`, click Environment Variables.
+            1. Search for `Edit Environment Variables`, click <a href="https://i.imgur.com/TW1fASX.png" target="_blank">Environment Variables</a>.
             2. In the section System Variables, find the PATH environment variable and select it.
             3. Click Edit. If the PATH environment variable does not exist, click New.
             4. In the Edit System Variable (or New System Variable) window, copy the value specified above.
