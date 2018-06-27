@@ -4,6 +4,6 @@
 * [[Navigation]]
 
 **Developers**
-* [[Build from source code]]
+* [[Build from Source Code]]
 * [[Coding Style Guide]]
 * [[Git Contributor Workflow]]
