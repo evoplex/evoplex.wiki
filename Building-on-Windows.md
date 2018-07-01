@@ -28,7 +28,7 @@ We assume that you have already obtained the source code and placed it at `C:\ev
             4. In the Edit System Variable (or New System Variable) window, copy the value specified above.
             5. Click OK. Close all remaining windows by clicking OK.
 
-* :collision: **After installing all those dependencies, reboot the computer.**
+* :collision: **After installing all those dependencies, reboot the computer.** :collision:
 
 
 ## Building from the command-line
@@ -49,7 +49,7 @@ cmake.exe --build . --config Release --target ALL_BUILD -- /maxcpucount:8
 
 Now, to run Evoplex:
 ```bash
-./bin/evoplex
+./releases/evoplex
 ```
 
 ## Building with QtCreator
