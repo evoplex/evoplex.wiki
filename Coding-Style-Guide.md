@@ -1,4 +1,4 @@
-Evoplex source code follows the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) with a few exceptions (see below). As a general rule, when writing code for Evoplex, make sure your code resembles the style of existing code.
+Evoplex source code follows the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) with a few exceptions (see below). As a general rule, when writing code for Evoplex, make sure your code resembles the style of existing code. The [C++ core guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) is also a good reference.
 
 ### Spaces vs. Tabs
 Use only spaces, and indent *4 spaces* at a time.
