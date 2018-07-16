@@ -11,21 +11,28 @@ We assume that you have already obtained the source code and placed it somewhere
 
 You can run the command below to install all of the necessary requirements.
 #### Ubuntu >= 17.10 (Artful) and Debian >= 10 (Buster)
-```
+``` bash
 sudo apt-get install cmake qt-default libqt5charts5-dev
 ```
 #### Fedora >= 26
-```
+``` bash
 sudo dnf install cmake qt5-qtbase-devel qt5-qtcharts
 ```
 #### openSUSE
-```
+``` bash
 sudo zypper install cmake libqt5-qtbase libQt5Charts5
 ```
-
+#### Others
+For any other distribution, you can download and install the latest open source version of Qt from [installer](https://www.qt.io/download).
+* The required packages are `Desktop gcc` and `Qt Charts`.
+* It's recommended that you install it at `/opt/Qt/`.
+* You should add Qt to your `PATH` variable as follows (assuming you installed Qt 5.11.1):
+``` bash
+export PATH=/opt/Qt/5.11.1/gcc_64/bin:$PATH
+```
 
 ## Building Evoplex
-Assuming you are at `/home/you/evoplex/` and that source code is at `/home/you/evoplex/evoplex/`
+Assuming you are at `/home/you/evoplex/` and the source code is at `/home/you/evoplex/evoplex/`
 ```
 mkdir build
 cd build
