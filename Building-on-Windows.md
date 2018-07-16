@@ -17,9 +17,9 @@ We assume that you have already obtained the source code and placed it at `C:\ev
 
 * **Qt >= 5.8:**
     * [Download](https://www.qt.io/download) and install the latest open source versions of `Qt` (eg, Qt 5.11 MSVC2017) and `QtCharts`. It's recommended that you install it at `C:\Qt\`.
-    * You should add Qt to your `PATH` variable as follows (assuming you installed *Qt 5.11.0*):
-        * *If you installed Qt for 32-bit:* `C:\Qt\Qt5.11.0\msvc2017_64;C:\Qt\Qt5.11.0\msvc2017_64\bin;C:\Qt\Qt5.11.0\msvc2017_64\lib;C:\Qt\Qt5.11.0\msvc2017_64\include`
-        * *If you installed Qt for 32-bit:* `C:\Qt\Qt5.11.0\msvc2017;C:\Qt\Qt5.11.0\msvc2017\bin;C:\Qt\Qt5.11.0\msvc2017\lib;C:\Qt\Qt5.11.0\msvc2017\include`
+    * You should add Qt to your `PATH` variable as follows (assuming you installed *Qt 5.11.1*):
+        * *If you installed Qt for 32-bit:* `C:\Qt\Qt5.11.1\msvc2017_64;C:\Qt\Qt5.11.1\msvc2017_64\bin;C:\Qt\Qt5.11.1\msvc2017_64\lib;C:\Qt\Qt5.11.1\msvc2017_64\include`
+        * *If you installed Qt for 32-bit:* `C:\Qt\Qt5.11.1\msvc2017;C:\Qt\Qt5.11.1\msvc2017\bin;C:\Qt\Qt5.11.1\msvc2017\lib;C:\Qt\Qt5.11.1\msvc2017\include`
 
         * How to set the `PATH` on Windows 10 and 8:
             1. Search for `Edit Environment Variables`, click <a href="https://i.imgur.com/TW1fASX.png" target="_blank">Environment Variables</a>.
@@ -58,7 +58,7 @@ Now, to run Evoplex:
 If you installed all [dependencies](#installing-dependencies) correctly,
 1. In QtCreator, open `Tools => Options...` in the toolbar
 2. Open the 'Kits' tab in the `Build&Run` panel.
-3. Click on the auto-detected kit (eg., *Desktop Qt 5.11.0 MSVC2017 64bit*)
+3. Click on the auto-detected kit (eg., *Desktop Qt 5.11.1 MSVC2017 64bit*)
     1. Make sure the compiler (C and C++) is set correctly. For example:
         * C ``Microsoft Visual C++ Compiler 15.0 (amd64)``
         * C++ ``Microsoft Visual C++ Compiler 15.0 (amd64)``
