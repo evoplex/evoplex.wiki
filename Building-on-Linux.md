@@ -12,7 +12,7 @@ We assume that you have already obtained the source code and placed it somewhere
 You can run the command below to install all of the necessary requirements.
 #### Ubuntu >= 17.10 (Artful) and Debian >= 10 (Buster)
 ``` bash
-sudo apt-get install cmake qt-default libqt5charts5-dev
+sudo apt-get install build-essential cmake qt-default libqt5charts5-dev
 ```
 #### Fedora >= 26
 ``` bash
