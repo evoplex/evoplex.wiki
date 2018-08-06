@@ -6,6 +6,8 @@ cpack .
 The `.deb` and `.rpm` packages will be createad at `/home/you/evoplex/build/`.
 
 ### Windows
+If you want to use the `Git Bash`, make sure you set the variable `VCINSTALLDIR` to the directory you installed MSVC, eg, `VCINSTALLDIR=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC`
+
 Considering you [compiled it from source](Building-on-Windows) and you are at `C:\evoplex\build\`, go to `C:\evoplex\` and run:
 ``` bash
 bash.exe evoplex/src/utils/win/win-installer.sh
