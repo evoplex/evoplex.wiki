@@ -1,9 +1,23 @@
-### Linux: RPM and DEB
+### Linux
+#### AppImage
+Download the [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/releases) appimage.
+
+Considering you [compiled Evoplex from source](Building-on-Linux) and you are at `/home/you/evoplex/build/`, run:
+``` bash
+make install DESTDIR=appdir
+cp ../evoplex/src/evoplex.desktop ../evoplex/src/evoplex.png appdir/usr/.
+./../linuxdeployqt-continuous-x86_64.AppImage appdir/usr/evoplex.desktop -appimage -bundle-non-qt-libs -no-translations
+```
+References:
+- [AppImage wiki](https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages#4-run-linuxdeployqt-on-your-qt-application)
+- [linuxdeployqt](https://github.com/probonopd/linuxdeployqt#usage)
+
+#### RPM and DEB
 Considering you [compiled Evoplex from source](Building-on-Linux) and you are at `/home/you/evoplex/build/`, run:
 ``` bash
 cpack .
 ```
-The `.deb` and `.rpm` packages will be createad at `/home/you/evoplex/build/`.
+The `.deb` and `.rpm` packages will be createad at `/home/you/evoplex/build/releases/`.
 
 ### Windows
 If you want to use the `Git Bash`, make sure you set the variable `VCINSTALLDIR` to the directory you installed MSVC, eg, `VCINSTALLDIR=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC`
