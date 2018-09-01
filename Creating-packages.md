@@ -2,7 +2,7 @@
 #### AppImage
 Download the [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/releases) appimage.
 
-Considering you [compiled Evoplex from source](Building-on-Linux) and you are at `/home/you/evoplex/build/`, run:
+Considering you [compiled Evoplex from source](Building-on-Linux) (make sure you set `-DCMAKE_INSTALL_PREFIX=/usr`) and you are at `/home/you/evoplex/build/`, run:
 ``` bash
 make install DESTDIR=appdir
 cp ../evoplex/src/evoplex.desktop ../evoplex/src/evoplex.png appdir/usr/.
