@@ -6,7 +6,7 @@ Considering you [compiled Evoplex from source](Building-on-Linux) (make sure you
 ``` bash
 make install DESTDIR=appdir
 cp ../evoplex/src/evoplex.desktop ../evoplex/src/evoplex.png appdir/usr/.
-./../linuxdeployqt-continuous-x86_64.AppImage appdir/usr/evoplex.desktop -appimage -bundle-non-qt-libs -no-translations
+./../linuxdeployqt-continuous-x86_64.AppImage appdir/usr/evoplex.desktop -appimage -bundle-non-qt-libs -no-translations -qmake=/home/cardinot/dev/qt/5.9.5/gcc_64/bin/qmake
 ```
 References:
 - [AppImage wiki](https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages#4-run-linuxdeployqt-on-your-qt-application)
