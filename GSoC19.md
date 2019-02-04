@@ -7,8 +7,8 @@ This page lists some ideas of projects for GSoC 2019.
 
 If you have any question, other ideas or would like to work on your own idea: **please, contact us!**
 
-- Mailing list:
-- Chat:
+- Mailing list: https://groups.google.com/group/evoplex
+- Chat: 
 - Twitter: https://twitter.com/EvoplexOrg (follow us)
 - [Give us a star!](https://github.com/evoplex/evoplex/stargazers) :star: :heart: 
 
