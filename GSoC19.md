@@ -56,20 +56,20 @@ Any GSoC project for Evoplex will almost certainly involve becoming closely fami
 
 **Communication**
 
-Participation in the community ([chat or the mailing list](#2-getting-in-touch)) is highly encouraged and helps us get a better picture of who you are, your abilities, and how you will be able to contribute to the Evoplex over the summer. In addition, the community is there to help you out! Feel free to ask questions, but do keep in mind that Evoplex is a fairly small organization, so there may not always be someone around to reply you to instantly.
+Participation in the community ([chat or the mailing list](#2-getting-in-touch)) is highly encouraged and helps us get a better picture of who you are, your abilities, and how you will be able to contribute to the Evoplex over the summer. In addition, the community is there to help you out! Feel free to ask questions, but do keep in mind that Evoplex is a fairly small organization, so there may not always be someone around to reply you instantly.
 
 During the summer, you'll have to:
-- Write a short report for us once a week (e.g., blog post)
+- Write a short report for us once a week (e.g., blog post).
 - Commit early and commit often! Push to GitHub so that we can see and review your work.
-- Actively work on our project timeline and communicate with us during the community bonding period
+- Actively work on our project timeline and communicate with us during the community bonding period.
 - Communicate every working day with your mentor. Just say "Hello" if you like. It can be via email, zulipchat, github comments etc.
 - If there is a reason why you can't work or can't contact us on a regular basis, please make us aware of this.
-- If you don't communicate with us regularly we will fail you.
+- If you don't communicate with us regularly, we will fail you.
 
 **Midterm and Final evaluations**
 
-- Set a realistic goal for mid-term. If you fail to meet your own goal we are more likely to fail you in the evaluations.
-- Have some code merged into our develop branch at the end of the summer to pass the final evaluation.
+- Set a realistic goal for mid-term. If you fail to meet your own goal, we are more likely to fail you in the evaluations.
+- Have some code merged into our repository at the end of the summer to pass the final evaluation.
 - The last point is a hard requirement. Make sure that your time plan includes it.
 
 ## 5. List of ideas
@@ -91,9 +91,9 @@ So, we should have a script engine to allow users to create models or graph gene
 - https://github.com/evoplex/evoplex/issues/4
 
 ## 6. Submitting your proposal
-Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019**([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if need ([contact](#2-getting-in-touch)).
+Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019** ([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if needed ([contact](#2-getting-in-touch)).
 
-**Attention:**
+:warning::warning:**Attention:**:warning::warning:
 - Your application **MUST** follow the guidelines [described here](GSoC-Application-Guide).
 - **The applications which do not follow the template will be ignored automatically.** :boom:
 
