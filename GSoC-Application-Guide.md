@@ -1,6 +1,20 @@
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2019" align="right"/>
+
 # GSoC - Application Guide
 
-Firstly, make sure you know [what we expect from you during GSoC](https://github.com/evoplex/evoplex/wiki/GSoC19#4-what-do-we-expect-from-you-during-gsoc).
+This page has some details on how you should prepare your proposal. If you want to know more about GSoC and Evoplex, you should start reading this [other page](GSoC19).
+
+#### Table of contents
+1. [Before you start](#1-before-you-start)
+2. [Application requirements](#2-application-requirements)
+3. [Application template](#3-application-template)
+    - [A. Basic information](#a-basic-information)
+    - [B. General questions](#b-general-questions)
+    - [C. Technical questions](#c-technical-questions)
+    - [D. Project proposal](#d-project-proposal)
+
+## 1. Before you start
+Firstly, make sure you know [what we expect from you during GSoC](GSoC19#4-what-do-we-expect-from-you-during-gsoc).
 
 Please, think about your choice of project carefully, you're going to be doing it full-time, during the whole summer. So, it's important that you choose something you're going to enjoy. Once you've made your mind up:
 
@@ -11,7 +25,7 @@ Please, think about your choice of project carefully, you're going to be doing i
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, [get in touch with us](GSoC19#2-getting-in-touch), we're happy to advise you.
 
-## 1. Application Requirements
+## 2. Application Requirements
 In order to be eligible, you MUST:
 1. Introduce yourself on the [mailing list and chat](GSoC19#2-getting-in-touch).
 2. Compile and use Evoplex from [source code](https://evoplex.org/docs/en/compiling-evoplex).
@@ -22,7 +36,7 @@ In order to be eligible, you MUST:
     - improve the [documentation](https://github.com/evoplex/evoplex.github.io/tree/src)
     - talk to us if you need suggestions :smile:
 
-## 2. Application Template
+## 3. Application Template
 
 ### A. Basic information
 - Full name
