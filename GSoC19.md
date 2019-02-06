@@ -2,7 +2,11 @@
 
 #### Table of contents
 1. [Introduction](#1-introduction)
-2. [Getting in touch](#2-getting-in-touch)
+2. [Getting in touch!](#2-getting-in-touch)
+3. [Who are we?](#3-who-are-we)
+4. [What do we expect from you?](#4-what-do-we-expect-from-you)
+5. [List of ideas](#5-list-of-ideas)
+6. [Submitting your proposal](#6-submitting-your-proposal)
 
 ## 1. Introduction
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
@@ -33,17 +37,28 @@ Our community values diversity and is committed to providing a productive, haras
 
 ## 4. What do we expect from you?
 
+## 5. List of ideas
+**The following list of projects are just some ideas. We are happy to hear any suggestions that you may have.***
 
-## 5. Submitting your proposal
+### Implementing a Script Engine
+**Description:** In many scenarios, the user may want to create simple scripts to run smaller sets of experiments. In those cases, performance might not be an issue and having to compile a proper plugin to perform simple tasks might be painful.
+So, we should have a script engine to allow users to create models or graph generators scripts that would behave just like a compiled plugin.
 
+**Requirements:** C++, Qt5, JavaScript and CMake.
+
+**Mentors:** [cardinot](https://github.com/cardinot), [afsza](https://github.com/afsza).
+
+**References:**
+- http://doc.qt.io/qt-5/qtjavascript.html
+- https://github.com/evoplex/evoplex/issues/4
+
+
+## 6. Submitting your proposal
 Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019**([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
 
 However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if need ([contact](#getting-in-touch)).
 
 See https://google.github.io/gsocguides/student/writing-a-proposal for some guidelines for writing a good proposal.
-
-## 6. Ideas List
-This page lists some ideas of projects for GSoC 2019.
 
 #### Acknowledgements
 This page was based on the instructions provided by several other FLOSS orgs (GSoC veteran): [MDAnalysis](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code), [Octave](), [Mozilla](), [Scilab](), and the [GSoC Guide](). :heart:
