@@ -1,3 +1,5 @@
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
+
 # Google Summer of Code 2019
 
 #### Table of contents
@@ -9,8 +11,6 @@
 6. [Submitting your proposal](#6-submitting-your-proposal)
 
 ## 1. Introduction
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
-
 *“[Google Summer of Code](https://summerofcode.withgoogle.com) (GSoC) is a global program focused on bringing more student developers into open source software development. Students work with an open source organization on a 3-month programming project during their break from school.”*
 
 #### Must read
@@ -95,7 +95,7 @@ So, we should have a script engine to allow users to create models or graph gene
 Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019**([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if need ([contact](#2-getting-in-touch)).
 
 **Attention:**
-- Your application **MUST** follow the guidelines described here.
+- Your application **MUST** follow the guidelines [described here](GSoC-Application-Guide).
 - **The applications which do not follow the template will be ignored automatically.** :boom:
 
 #### Acknowledgements
