@@ -1,6 +1,5 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2019" align="right"/>
-
 # GSoC - Application Guide
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2019" align="right"/>
 
 This page has some details on how you should prepare your proposal. If you want to know more about GSoC and Evoplex, you should start reading this [other page](GSoC19).
 
