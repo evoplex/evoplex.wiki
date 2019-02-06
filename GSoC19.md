@@ -39,7 +39,7 @@ So, if you have any question, suggestion or ideas: **please, contact us!**
 - [Subscribe to our Youtube channel!](https://www.youtube.com/channel/UCUh-TLzsqG1of7rDh4R3nKw) :heart:
 
 ## 3. Who are we?
-Evoplex is (mostly) maintained by students and scientists of the [National University of Ireland](https://nuigalway.ie). The project was started by members of the [Computational Intelligence Research Group](https://cirg.nuigalway.ie), who could not find any other FLOSS option available to fit their needs. We are friendly, cooperative and relatively informal. We will take your work with respect and appreciate the time that you will spend on Evoplex since it will help us in both our own and our community's research projects.
+Evoplex is (mostly) maintained by students and scientists of the [National University of Ireland Galway](https://nuigalway.ie). The project was started by members of the [Computational Intelligence Research Group](https://cirg.nuigalway.ie), who could not find any other FLOSS option available to fit their needs. We are friendly, cooperative and relatively informal. We will take your work with respect and appreciate the time that you will spend on Evoplex since it will help us in both our own and our community's research projects.
 
 Our community values diversity and is committed to providing a productive, harassment-free to every member. Our code of conduct explains the values that we as a community uphold. Every member (and every GSoC student) agrees to follow the [Code of Conduct](https://github.com/evoplex/evoplex/blob/master/CODE_OF_CONDUCT.md).
 
