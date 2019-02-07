@@ -78,17 +78,37 @@ The following list of projects are just some ideas.
 
 **So, we are happy to hear any suggestions that you may have**. Please, [contact us!](#2-getting-in-touch)) :smiley:
 
-### Implementing a Script Engine
+### Evoplex Script Engine
 **Description:** In many scenarios, the user may want to create simple scripts to run smaller sets of experiments. In those cases, performance might not be an issue and having to compile a proper plugin to perform simple tasks might be painful.
 So, we should have a script engine to allow users to create models or graph generators scripts that would behave just like a compiled plugin.
 
+**Deliverable:** implement the script engine; write unit-tests; implement a few demo scripts; and provide documentation.
+
 **Requirements:** C++, Qt5, JavaScript and CMake.
+
+**Difficulty:** 7/10
 
 **Mentors:** [cardinot](https://github.com/cardinot), [afsza](https://github.com/afsza).
 
 **References:**
 - http://doc.qt.io/qt-5/qtjavascript.html
 - https://github.com/evoplex/evoplex/issues/4
+
+### GUI Improvements
+Although very functional, the Evoplex GUI lacks a lot of features. This project comprises several smaller work packages (WP), which can vary both in difficulty and in time to accomplish. Below are some ideas which could be composed in this project:
+- **Shortcuts Manager:** Evoplex should allow the users to set keyboard shortcuts to speed up their workflow. This WP includes the implementation of a widget to allow searching, customizing, resetting, exporting and importing the keyboard shortcuts.
+- **Localization:** Evoplex should support the translation of its strings. It should be possible to select the languages on the GUI via the settings window and the menubar.
+- **Colormap editor:** The graph and grid widgets allow the users to select some of the predefined colormaps. However, currently, it's not possible to set a custom colormap. This WP should include the development of a widget to allow creating, editing, removing, importing and exporting colormaps.
+- **Allow saving the experiment's workplace**: The experiment widget should allow saving, loading, importing and exporting predefined workplace. For instance, imagine that you open two graph widgets, you resize them, zoom-out in one of them to have a complete view of the graph, set the colomap of the other one and choose to plot a different attribute. Then, you should be able to store the state of your current workplace to be used later.
+- **Graph duplication:** the graph and grid widgets could have a button to allow its duplication. For instance, you open the graph widget, zoom-out, set the color and attribute; then, if you want to open another view with the same state, you would have to do everything again. So, the graph widget should have a "duplicate" button to allow opening a new widget with a clone of the current graph.
+
+**Deliverable:** This is a flexible project, it's expected that students may want to add/remove/replace something to this list. However, the student must be careful to clearly demonstrate that the project will require 12 weeks (40 hours per week) to be completed. Despite being a requirement for any other project, if you plan to add something new to this list, you must contact the mentors (mailing list or chat) prior to submitting your application.
+
+**Requirements:** C++, Qt5 and CMake.
+
+**Difficulty:** 2/10 - 7/10 depending on the feature.
+
+**Mentors:** [cardinot](https://github.com/cardinot), [afsza](https://github.com/afsza).
 
 ## 6. Submitting your proposal
 Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019** ([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if needed ([contact](#2-getting-in-touch)).
