@@ -110,6 +110,21 @@ Although very functional, the Evoplex GUI lacks a lot of features. This project 
 
 **Mentors:** [cardinot](https://github.com/cardinot), [afsza](https://github.com/afsza).
 
+### Graph Designer
+We should have a tool to allow for drawing graphs.
+Initial requirements:
+- Initialize graph from a Graph Generator plugin (or empty canvas)
+- Create/delete nodes (and edges) using the mouse
+- Drag'nDrop nodes
+- Add/delete nodes (and edges) attributes
+- Export the graph to CSV format
+
+**Requirements:** C++, Qt5, OpenGL and CMake.
+
+**Difficulty:** 7/10
+
+**Mentors:** [cardinot](https://github.com/cardinot), [afsza](https://github.com/afsza).
+
 ## 6. Submitting your proposal
 Proposals must be sent through the official [GSoC page](https://summerofcode.withgoogle.com). The student’s application period for GSoC **starts on March 25, 2019**, and **finishes on April 9, 2019** ([see the timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if needed ([contact](#2-getting-in-touch)).
 
