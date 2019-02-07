@@ -1,5 +1,5 @@
 # Google Summer of Code 2019
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-icon-192.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
 
 #### Table of contents
 1. [Introduction](#1-introduction)
