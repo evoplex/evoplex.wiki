@@ -78,7 +78,7 @@ The following list of projects are just some ideas.
 
 **So, we are happy to hear any suggestions that you may have**. Please, [contact us!](#2-getting-in-touch)) :smiley:
 
-### Evoplex Script Engine
+### Evoplex Scripting Engine
 **Description:** In many scenarios, the user may want to create simple scripts to run smaller sets of experiments. In those cases, performance might not be an issue and having to compile a proper plugin to perform simple tasks might be painful.
 So, we should have a script engine to allow users to create models or graph generators scripts that would behave just like a compiled plugin.
 
