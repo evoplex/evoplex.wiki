@@ -3,6 +3,6 @@ Welcome to the evoplex wiki!
 ### Documentation:
 - https://evoplex.org/docs
 
-### Google Summer of Code 2019:
-- [Introduction and project ideas](GSoC19)
-- [Application guidelines](GSoC-Application-Guide)
+### ESA Summer of Code in Space 2019:
+- [Introduction and project ideas](SoCis-2019)
+- [Application guidelines](SoCiS-Application-Guide)
