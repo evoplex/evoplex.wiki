@@ -1,3 +1,6 @@
+# ESA Summer of Code in Space
+<img src="https://socis.esa.int/wp-content/uploads/2019/02/cropped-esa-logo.png" title="Summer of Code in Space" alt="Summer of Code in Space" align="right" width="210px" />
+
 This page has some details on how you should prepare your proposal. If you want to know more about SoC and Evoplex, you should start reading this [other page](SoCiS-2019).
 
 #### Table of contents
