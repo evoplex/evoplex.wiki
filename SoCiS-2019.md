@@ -124,5 +124,5 @@ Initial requirements:
 Proposals must be sent through the official [SoCiS page](https://socis.esa.int). The student’s application period for SoCiS **starts on April 19, 2019**, and **finishes on May 4, 2019** ([see the timeline](https://socis.esa.int/timeline)). However, we encourage students to send a first draft early in this period, this allows us to give feedback and ask for more information if needed ([contact](#2-getting-in-touch)).
 
 :warning::warning:**Attention:**:warning::warning:
-- Your application **MUST** follow the guidelines [described here](SoC-Application-Guide).
+- Your application **MUST** follow the guidelines [described here](SoCiS-Application-Guide).
 - **The applications which do not follow the template will be ignored automatically.** :boom:
